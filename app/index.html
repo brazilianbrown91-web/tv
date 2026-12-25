@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#05070d">
+<title>شاشة بيتنا</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="bg" width="96" height="54"></canvas><div id="shade"></div>
+
+  <section id="home" class="scr">
+    <header>
+      <div><div id="greet"></div><div id="sub"></div></div>
+      <div class="chips"><span class="chip" id="weather"></span><span class="chip" id="net"></span><button class="chip f" id="gear" aria-label="الإعدادات"></button></div>
+    </header>
+    <div class="mid">
+      <div><div id="clock"><span id="time"></span><small id="ampm"></small></div><div id="date"></div></div>
+      <div id="prayer"><div class="mut" id="pcity"></div><div id="pnext"></div><div id="pleft"></div><div id="ptimes"></div></div>
+    </div>
+    <div class="lbl">تطبيقاتك</div>
+    <div id="apps"></div>
+    <div id="cards"></div>
+    <footer><kbd>◀▶</kbd> للتنقل <kbd>OK</kbd> للفتح <kbd>رجوع</kbd> اللوحة الجدارية</footer>
+  </section>
+
+  <section id="wall" class="scr">
+    <img id="w1" class="wimg" alt=""><img id="w2" class="wimg" alt=""><div id="dim"></div>
+    <div id="whint"><kbd>◀▶</kbd> تغيير اللوحة <kbd>▲</kbd> اختيار لوحة <kbd>OK</kbd> الرئيسية</div>
+    <div id="winfo"><div><b id="wname"></b><span id="wsub"></span></div><span id="wpray"></span><span id="wtime"></span></div>
+  </section>
+
+  <section id="azkar" class="scr">
+    <header><div><h1 id="aztitle"></h1><div class="tabs"><button class="chip f" data-az="morning">الصباح</button><button class="chip f" data-az="evening">المساء</button></div></div><div class="mut"><kbd>رجوع</kbd> الرئيسية</div></header>
+    <div id="azbox"><p id="aztext"></p></div>
+    <div id="azfoot"><span id="azpos"></span><button id="azcount" class="f"></button><span>OK للعدّ · ◀▶ للتنقل</span></div>
+  </section>
+
+  <section id="page" class="scr"><header><div><h1 id="ptitle"></h1><div class="mut" id="psub"></div></div><div class="mut"><kbd>رجوع</kbd> للخلف</div></header><div id="pbody"></div></section>
+
+  <div id="modal"><div id="mbox"></div></div>
+  <div id="alert"><div class="aicon"></div><div class="mut">حان الآن وقت</div><h1 id="aname"></h1><div id="awhere"></div><div class="mut" id="aact"></div><button class="f" id="aok">حسنًا</button></div>
+  <div id="toast"></div>
+</div>
+<input type="file" id="file" accept="image/*" multiple hidden><input type="file" id="afile" accept="audio/*" hidden>
+<script src="prayer.js"></script><script src="data.js"></script><script src="art.js"></script><script src="app.js"></script>
+</body>
+</html>
