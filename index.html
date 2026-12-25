@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شاشة بيتنا</title><link rel="icon" href="icon.png">
+<style>
+body{margin:0;background:#07100e;color:#eef1f7;font:18px/1.8 'Segoe UI','Noto Sans Arabic',Tahoma,sans-serif}
+main{max-width:620px;margin:auto;padding:40px 22px}
+img{width:96px;display:block}h1{margin:14px 0 4px;font-size:34px}h2{font-size:22px;margin:36px 0 8px}
+p{color:#b7c3c0;margin:0 0 22px}
+a.b{display:inline-block;background:#1f7a5a;color:#fff;text-decoration:none;font-weight:700;padding:14px 30px;border-radius:14px}
+a.b:focus,a.b:hover{outline:4px solid #fff}
+li{margin-bottom:8px}code{background:#16231f;padding:2px 8px;border-radius:6px;direction:ltr;display:inline-block}
+</style>
+</head>
+<body><main>
+<img src="icon.png" alt=""><h1>شاشة بيتنا</h1>
+<p>الساعة والتاريخ الهجري ومواقيت الصلاة والأذكار ولوحات جدارية، على تلفزيونك. لتلفزيونات أندرويد وGoogle TV.</p>
+<a class="b" href="tv.apk">تحميل للتلفزيون</a>
+<h2>طريقة التثبيت</h2>
+<ol>
+<li>من متجر Google Play في التلفزيون، ثبّت تطبيق <b>Downloader</b>.</li>
+<li>من إعدادات التلفزيون، اسمح لـ Downloader بتثبيت «تطبيقات غير معروفة».</li>
+<li>افتح Downloader واكتب: <code id="u"></code></li>
+<li>إذا خلص التحميل، اضغط Install.</li>
+</ol>
+</main>
+<script>document.getElementById('u').textContent = (location.host + location.pathname).replace(/index\.html$/, '') + 'tv.apk';</script>
+</body></html>
